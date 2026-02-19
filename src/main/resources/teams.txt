@@ -1,0 +1,9 @@
+Arsenal;Anglie;Premier League;src\main\resources\logos\Arsenal.png
+Chelsea;Anglie;Premier League;src\main\resources\logos\Chelsea.png
+Liverpool;Anglie;Premier League;src\main\resources\logos\Liverpool.png
+Viktoria Plzeň;Česko;Chance Liga;src\main\resources\logos\Viktoria_Plzeň.png
+Sparta Praha;Česko;Chance Liga;src\main\resources\logos\Sparta_Praha.png
+Slavia Praha;Česko;Chance Liga;src/main/resources/logos/Slavia_Praha.png
+Tottenham Hotspur;Anglie;Premier League;src/main/resources/logos/Tottenham_Hotspur.png
+Manchester United;Anglie;Premier League;src/main/resources/logos/Manchester_United.png
+Manchester City;Anglie;Premier League;src/main/resources/logos/Manchester_City.png

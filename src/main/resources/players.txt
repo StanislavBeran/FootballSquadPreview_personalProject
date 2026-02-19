@@ -1,0 +1,233 @@
+David Raya;BR;1;Arsenal;src\main\resources\faces\David_Raya.png
+Kepa Arrizabalaga;BR;13;Arsenal;src\main\resources\faces\Kepa_Arrizabalaga.png
+William Saliba;OB;2;Arsenal;src\main\resources\faces\William_Saliba.png
+Gabriel Magalhães;OB;6;Arsenal;src\main\resources\faces\Gabriel_Magalhães.png
+Piero Hincapié;OB;5;Arsenal;src\main\resources\faces\Piero_Hincapié.png
+Cristhian Mosquera;OB;3;Arsenal;src\main\resources\faces\Cristhian_Mosquera.png
+Riccardo Calafiori;OB;33;Arsenal;src\main\resources\faces\Riccardo_Calafiori.png
+Myles Lewis-Skelly;OB;49;Arsenal;src\main\resources\faces\Myles_Lewis-Skelly.png
+Jurriën Timber;OB;12;Arsenal;src\main\resources\faces\Jurriën_Timber.png
+Ben White;OB;4;Arsenal;src\main\resources\faces\Ben_White.png
+Martín Zubimendi;ZÁ;36;Arsenal;src\main\resources\faces\Martín_Zubimendi.png
+Christian Nørgaard;ZÁ;16;Arsenal;src\main\resources\faces\Christian_Nørgaard.png
+Declan Rice;ZÁ;41;Arsenal;src\main\resources\faces\Declan_Rice.png
+Mikel Merino;ZÁ;23;Arsenal;src\main\resources\faces\Mikel_Merino.png
+Martin Ødegaard;ZÁ;8;Arsenal;src\main\resources\faces\Martin_Ødegaard.png
+Eberechi Eze;ZÁ;10;Arsenal;src\main\resources\faces\Eberechi_Eze.png
+Gabriel Martinelli;ÚT;11;Arsenal;src\main\resources\faces\Gabriel_Martinelli.png
+Leandro Trossard;ÚT;19;Arsenal;src\main\resources\faces\Leandro_Trossard.png
+Bukayo Saka;ÚT;7;Arsenal;src\main\resources\faces\Bukayo_Saka.png
+Noni Madueke;ÚT;20;Arsenal;src\main\resources\faces\Noni_Madueke.png
+Max Dowman;ÚT;56;Arsenal;src\main\resources\faces\Max_Dowman.png
+Viktor Gyökeres;ÚT;14;Arsenal;src\main\resources\faces\Viktor_Gyökeres.png
+Kai Havertz;ÚT;29;Arsenal;src\main\resources\faces\Kai_Havertz.png
+Gabriel Jesus;ÚT;9;Arsenal;src\main\resources\faces\Gabriel_Jesus.png
+Daniel Vašulín;ÚT;51;Viktoria Plzeň;src\main\resources\faces\Daniel_Vašulín.png
+Prince Adu;ÚT;80;Viktoria Plzeň;src\main\resources\faces\Prince_Adu.png
+Salim Lawal;ÚT;70;Viktoria Plzeň;src\main\resources\faces\Salim_Lawal.png
+Cheick Souaré;ZÁ;19;Viktoria Plzeň;src\main\resources\faces\Cheick_Souaré.png
+Matěj Valenta;ZÁ;32;Viktoria Plzeň;src\main\resources\faces\Matěj_Valenta.png
+Mohamed Toure;ÚT;10;Viktoria Plzeň;src\main\resources\faces\Mohamed_Toure.png
+Denis Višinský;ZÁ;9;Viktoria Plzeň;src\main\resources\faces\Denis_Višinský.png
+Matěj Vydra;ÚT;11;Viktoria Plzeň;src\main\resources\faces\Matěj_Vydra.png
+Alexandr Sojka;ZÁ;12;Viktoria Plzeň;src\main\resources\faces\Alexandr_Sojka.png
+Tom Slončík;ZÁ;29;Viktoria Plzeň;src\main\resources\faces\Tom_Slončík.png
+Jiří Panoš;ZÁ;20;Viktoria Plzeň;src\main\resources\faces\Jiří_Panoš.png
+Amar Memič;ZÁ;99;Viktoria Plzeň;src\main\resources\faces\Amar_Memič.png
+Tomáš Ladra;ZÁ;18;Viktoria Plzeň;src\main\resources\faces\Tomáš_Ladra.png
+Patrik Hrošovský;ZÁ;17;Viktoria Plzeň;src\main\resources\faces\Patrik_Hrošovský.png
+Lukáš Červ;ZÁ;6;Viktoria Plzeň;src\main\resources\faces\Lukáš_Červ.png
+Karel Spáčil;OB;5;Viktoria Plzeň;src\main\resources\faces\Karel_Spáčil.png
+Jan Paluska;OB;22;Viktoria Plzeň;src\main\resources\faces\Jan_Paluska.png
+Dávid Krčík;OB;37;Viktoria Plzeň;src\main\resources\faces\Dávid_Krčík.png
+Adam Kadlec;OB;16;Viktoria Plzeň;src\main\resources\faces\Adam_Kadlec.png
+Václav Jemelka;OB;21;Viktoria Plzeň;src\main\resources\faces\Václav_Jemelka.png
+Sampson Dweh;OB;40;Viktoria Plzeň;src\main\resources\faces\Sampson_Dweh.png
+Merchas Doski;OB;14;Viktoria Plzeň;src\main\resources\faces\Merchas_Doski.png
+Florian Wiegele;BR;44;Viktoria Plzeň;src\main\resources\faces\Florian_Wiegele.png
+Marián Tvrdoň;BR;13;Viktoria Plzeň;src\main\resources\faces\Marián_Tvrdoň.png
+Dominik Ťapaj;BR;1;Viktoria Plzeň;src\main\resources\faces\Dominik_Ťapaj.png
+Matyáš Šilhavý;BR;15;Viktoria Plzeň;src\main\resources\faces\Matyáš_Šilhavý.png
+Jan Kuchta;ÚT;10;Sparta Praha;src\main\resources\faces\Jan_Kuchta.png
+Lukáš Haraslín;ZÁ;22;Sparta Praha;src\main\resources\faces\Lukáš_Haraslín.png
+Kaan Kairinen;ZÁ;6;Sparta Praha;src\main\resources\faces\Kaan_Kairinen.png
+John Mercado;ZÁ;7;Sparta Praha;src\main\resources\faces\John_Mercado.png
+Jakub Surovčík;BR;44;Sparta Praha;src\main\resources\faces\Jakub_Surovčík.png
+Peter Vindahl;BR;1;Sparta Praha;src\main\resources\faces\Peter_Vindahl.png
+Jhoanner Chávez;OB;14;Sparta Praha;src\main\resources\faces\Jhoanner_Chávez.png
+Elias Cobbaut;OB;33;Sparta Praha;src\main\resources\faces\Elias_Cobbaut.png
+Pavel Kadeřábek;OB;3;Sparta Praha;src\main\resources\faces\Pavel_Kadeřábek.png
+Jakub Martinec;OB;4;Sparta Praha;src\main\resources\faces\Jakub_Martinec.png
+Filip Panák;OB;27;Sparta Praha;src\main\resources\faces\Filip_Panák.png
+Matěj Ryneš;OB;11;Sparta Praha;src\main\resources\faces\Matěj_Ryneš.png
+Adam Ševínský;OB;19;Sparta Praha;src\main\resources\faces\Adam_Ševínský.png
+Oliver Sonne;OB;17;Sparta Praha;src\main\resources\faces\Oliver_Sonne.png
+Asger Sørensen;OB;25;Sparta Praha;src\main\resources\faces\Asger_Sørensen.png
+Emmanuel Uchenna;OB;16;Sparta Praha;src\main\resources\faces\Emmanuel_Uchenna.png
+Jaroslav Zelený;OB;30;Sparta Praha;src\main\resources\faces\Jaroslav_Zelený.png
+Magnus Kofod;ZÁ;8;Sparta Praha;src\main\resources\faces\Magnus_Kofod.png
+Santiago Eneme;ZÁ;5;Sparta Praha;src\main\resources\faces\Santiago_Eneme.png
+Joao Grimaldo;ZÁ;21;Sparta Praha;src\main\resources\faces\Joao_Grimaldo.png
+Andrew Irving;ZÁ;18;Sparta Praha;src\main\resources\faces\Andrew_Irving.png
+Garang Kuol;ZÁ;36;Sparta Praha;src\main\resources\faces\Garang_Kuol.png
+Sivert Mannsverk;ZÁ;20;Sparta Praha;src\main\resources\faces\Sivert_Mannsverk.png
+Patrik Vydra;ZÁ;26;Sparta Praha;src\main\resources\faces\Patrik_Vydra.png
+Albion Rrahmani;ÚT;9;Sparta Praha;src\main\resources\faces\Albion_Rrahmani.png
+Matyáš Vojta;ÚT;29;Sparta Praha;src\main\resources\faces\Matyáš_Vojta.png
+Ondřej Kolář;BR;1;Slavia Praha;src\main\resources\faces\Ondřej_Kolář.png
+Jakub Markovič;BR;35;Slavia Praha;src\main\resources\faces\Jakub_Markovič.png
+Jindřich Staněk;BR;36;Slavia Praha;src\main\resources\faces\Jindřich_Staněk.png
+Jan Bořil;OB;18;Slavia Praha;src\main\resources\faces\Jan_Bořil.png
+Štěpán Chaloupek;OB;32;Slavia Praha;src\main\resources\faces\Štěpán_Chaloupek.png
+Tomáš Holeš;OB;3;Slavia Praha;src\main\resources\faces\Tomáš_Holeš.png
+Samuel Isife;OB;14;Slavia Praha;src\main\resources\faces\Samuel_Isife.png
+Dominik Javorček;OB;37;Slavia Praha;src\main\resources\faces\Dominik_Javorček.png
+David Jurásek;OB;39;Slavia Praha;src\main\resources\faces\David_Jurásek.png
+Youssoupha Mbodji;OB;12;Slavia Praha;src\main\resources\faces\Youssoupha_Mbodji.png
+Igoh Ogbu;OB;5;Slavia Praha;src\main\resources\faces\Igoh_Ogbu.png
+Tomáš Vlček;OB;27;Slavia Praha;src\main\resources\faces\Tomáš_Vlček.png
+David Zima;OB;24;Slavia Praha;src\main\resources\faces\David_Zima.png
+Ondřej Zmrzlý;OB;33;Slavia Praha;src\main\resources\faces\Ondřej_Zmrzlý.png
+Alexandr Bužek;ZÁ;20;Slavia Praha;src\main\resources\faces\Alexandr_Bužek.png
+Muhammed Cham;ZÁ;10;Slavia Praha;src\main\resources\faces\Muhammed_Cham.png
+David Douděra;ZÁ;21;Slavia Praha;src\main\resources\faces\David_Douděra.png
+David Moses;ZÁ;16;Slavia Praha;src\main\resources\faces\David_Moses.png
+Dorley Oscar;ZÁ;19;Slavia Praha;src\main\resources\faces\Dorley_Oscar.png
+Lukáš Provod;ZÁ;17;Slavia Praha;src\main\resources\faces\Lukáš_Provod.png
+Michal Sadílek;ZÁ;23;Slavia Praha;src\main\resources\faces\Michal_Sadílek.png
+Youssoupha Sanyang;ZÁ;11;Slavia Praha;src\main\resources\faces\Youssoupha_Sanyang.png
+Tomáš Chorý;ÚT;25;Slavia Praha;src\main\resources\faces\Tomáš_Chorý.png
+Mojmír Chytil;ÚT;13;Slavia Praha;src\main\resources\faces\Mojmír_Chytil.png
+Vasil Kušej;ÚT;9;Slavia Praha;src\main\resources\faces\Vasil_Kušej.png
+Erik Prekop;ÚT;31;Slavia Praha;src\main\resources\faces\Erik_Prekop.png
+Ivan Schranz;ÚT;26;Slavia Praha;src\main\resources\faces\Ivan_Schranz.png
+Guglielmo Vicario;BR;1;Tottenham Hotspur;src\main\resources\faces\Guglielmo_Vicario.png
+Antonín Kinský;BR;31;Tottenham Hotspur;src\main\resources\faces\Antonín_Kinský.png
+Brandon Austin;BR;40;Tottenham Hotspur;src\main\resources\faces\Brandon_Austin.png
+Radu Drăgușin;OB;3;Tottenham Hotspur;src\main\resources\faces\Radu_Drăgușin.png
+Kevin Danso;OB;4;Tottenham Hotspur;src\main\resources\faces\Kevin_Danso.png
+Destiny Udogie;OB;13;Tottenham Hotspur;src\main\resources\faces\Destiny_Udogie.png
+Cristian Romero;OB;17;Tottenham Hotspur;src\main\resources\faces\Cristian_Romero.png
+Pedro Porro;OB;23;Tottenham Hotspur;src\main\resources\faces\Pedro_Porro.png
+Djed Spence;OB;24;Tottenham Hotspur;src\main\resources\faces\Djed_Spence.png
+Micky van de Ven;OB;37;Tottenham Hotspur;src\main\resources\faces\Micky_van_de_Ven.png
+Ben Davies;OB;33;Tottenham Hotspur;src\main\resources\faces\Ben_Davies.png
+João Palhinha;ZÁ;6;Tottenham Hotspur;src\main\resources\faces\João_Palhinha.png
+Xavi Simons;ZÁ;7;Tottenham Hotspur;src\main\resources\faces\Xavi_Simons.png
+Yves Bissouma;ZÁ;8;Tottenham Hotspur;src\main\resources\faces\Yves_Bissouma.png
+James Maddison;ZÁ;10;Tottenham Hotspur;src\main\resources\faces\James_Maddison.png
+Archie Gray;ZÁ;14;Tottenham Hotspur;src\main\resources\faces\Archie_Gray.png
+Lucas Bergvall;ZÁ;15;Tottenham Hotspur;src\main\resources\faces\Lucas_Bergvall.png
+Mohammed Kudus;ZÁ;20;Tottenham Hotspur;src\main\resources\faces\Mohammed_Kudus.png
+Dejan Kulusevski;ZÁ;21;Tottenham Hotspur;src\main\resources\faces\Dejan_Kulusevski.png
+Conor Gallagher;ZÁ;22;Tottenham Hotspur;src\main\resources\faces\Conor_Gallagher.png
+Pape Matar Sarr;ZÁ;29;Tottenham Hotspur;src\main\resources\faces\Pape_Matar_Sarr.png
+Rodrigo Bentancur;ZÁ;30;Tottenham Hotspur;src\main\resources\faces\Rodrigo_Bentancur.png
+Andrade Richarlison;ÚT;9;Tottenham Hotspur;src\main\resources\faces\Andrade_Richarlison.png
+Mathys Tel;ÚT;11;Tottenham Hotspur;src\main\resources\faces\Mathys_Tel.png
+Dominic Solanke;ÚT;19;Tottenham Hotspur;src\main\resources\faces\Dominic_Solanke.png
+Wilson Odobert;ÚT;28;Tottenham Hotspur;src\main\resources\faces\Wilson_Odobert.png
+Randal Kolo Muani;ÚT;39;Tottenham Hotspur;src\main\resources\faces\Randal_Kolo_Muani.png
+Robert Sánchez;BR;1;Chelsea;src\main\resources\faces\Robert_Sánchez.png
+Filip Jörgensen;BR;12;Chelsea;src\main\resources\faces\Filip_Jörgensen.png
+Gaga Slonina;BR;44;Chelsea;src\main\resources\faces\Gaga_Slonina.png
+Marc Cucurella;OB;3;Chelsea;src\main\resources\faces\Marc_Cucurella.png
+Tosin Adarabioyo;OB;4;Chelsea;src\main\resources\faces\Tosin_Adarabioyo.png
+Benoît Badiashile;OB;5;Chelsea;src\main\resources\faces\Benoît_Badiashile.png
+Levi Colwill;OB;6;Chelsea;src\main\resources\faces\Levi_Colwill.png
+Reece James;OB;24;Chelsea;src\main\resources\faces\Reece_James.png
+Malo Gusto;OB;27;Chelsea;src\main\resources\faces\Malo_Gusto.png
+Wesley Fofana;OB;29;Chelsea;src\main\resources\faces\Wesley_Fofana.png
+Enzo Fernández;ZÁ;8;Chelsea;src\main\resources\faces\Enzo_Fernández.png
+Cole Palmer;ZÁ;20;Chelsea;src\main\resources\faces\Cole_Palmer.png
+Moisés Caicedo;ZÁ;25;Chelsea;src\main\resources\faces\Moisés_Caicedo.png
+Roméo Lavia;ZÁ;45;Chelsea;src\main\resources\faces\Roméo_Lavia.png
+Pedro Neto;ÚT;7;Chelsea;src\main\resources\faces\Pedro_Neto.png
+Mykhailo Mudryk;ÚT;10;Chelsea;src\main\resources\faces\Mykhailo_Mudryk.png
+Estêvão Willian;ÚT;34;Chelsea;src\main\resources\faces\Estêvão_Willian.png
+Dário Essugo;ZÁ;14;Chelsea;src\main\resources\faces\Dário_Essugo.png
+Andrey Santos;ZÁ;16;Chelsea;src\main\resources\faces\Andrey_Santos.png
+Jorrel Hato;OB;4;Chelsea;src\main\resources\faces\Jorrel_Hato.png
+Trevoh Chalobah;OB;14;Chelsea;src\main\resources\faces\Trevoh_Chalobah.png
+Josh Acheampong;OB;32;Chelsea;src\main\resources\faces\Josh_Acheampong.png
+Joao Pedro;ÚT;9;Chelsea;src\main\resources\faces\Joao_Pedro.png
+Marc Guiu;ÚT;38;Chelsea;src\main\resources\faces\Marc_Guiu.png
+Alejandro Garnacho;ÚT;17;Chelsea;src\main\resources\faces\Alejandro_Garnacho.png
+Jamie Gittens;ÚT;43;Chelsea;src\main\resources\faces\Jamie_Gittens.png
+Liam Delap;ÚT;15;Chelsea;src\main\resources\faces\Liam_Delap.png
+Alisson Becker;BR;25;Liverpool;src\main\resources\faces\Alisson_Becker.png
+Giorgi Mamardashvili;BR;25;Liverpool;src\main\resources\faces\Giorgi_Mamardashvili.png
+Freddie Woodman;BR;28;Liverpool;src\main\resources\faces\Freddie_Woodman.png
+Virgil van Dijk;OB;4;Liverpool;src\main\resources\faces\Virgil_van_Dijk.png
+Ibrahima Konaté;OB;5;Liverpool;src\main\resources\faces\Ibrahima_Konaté.png
+Joe Gomez;OB;2;Liverpool;src\main\resources\faces\Joe_Gomez.png
+Milos Kerkez;OB;6;Liverpool;src\main\resources\faces\Milos_Kerkez.png
+Giovanni Leoni;OB;15;Liverpool;src\main\resources\faces\Giovanni_Leoni.png
+Andrew Robertson;OB;26;Liverpool;src\main\resources\faces\Andrew_Robertson.png
+Jeremie Frimpong;OB;30;Liverpool;src\main\resources\faces\Jeremie_Frimpong.png
+Conor Bradley;OB;12;Liverpool;src\main\resources\faces\Conor_Bradley.png
+Alexis Mac Allister;ZÁ;10;Liverpool;src\main\resources\faces\Alexis_Mac_Allister.png
+Dominik Szoboszlai;ZÁ;8;Liverpool;src\main\resources\faces\Dominik_Szoboszlai.png
+Florian Wirtz;ZÁ;7;Liverpool;src\main\resources\faces\Florian_Wirtz.png
+Curtis Jones;ZÁ;17;Liverpool;src\main\resources\faces\Curtis_Jones.png
+Ryan Gravenberch;ZÁ;38;Liverpool;src\main\resources\faces\Ryan_Gravenberch.png
+Wataru Endo;ZÁ;3;Liverpool;src\main\resources\faces\Wataru_Endo.png
+Trey Nyoni;ZÁ;42;Liverpool;src\main\resources\faces\Trey_Nyoni.png
+Mohamed Salah;ÚT;11;Liverpool;src\main\resources\faces\Mohamed_Salah.png
+Alexander Isak;ÚT;9;Liverpool;src\main\resources\faces\Alexander_Isak.png
+Cody Gakpo;ÚT;18;Liverpool;src\main\resources\faces\Cody_Gakpo.png
+Federico Chiesa;ÚT;14;Liverpool;src\main\resources\faces\Federico_Chiesa.png
+Hugo Ekitike;ÚT;22;Liverpool;src\main\resources\faces\Hugo_Ekitike.png
+Rio Ngumoha;ÚT;73;Liverpool;src\main\resources\faces\Rio_Ngumoha.png
+Gianluigi Donnarumma;BR;25;Manchester City;src\main\resources\faces\Gianluigi_Donnarumma.png
+James Trafford;BR;1;Manchester City;src\main\resources\faces\James_Trafford.png
+Marcus Bettinelli;BR;13;Manchester City;src\main\resources\faces\Marcus_Bettinelli.png
+Josko Gvardiol;OB;24;Manchester City;src\main\resources\faces\Josko_Gvardiol.png
+Rúben Dias;OB;3;Manchester City;src\main\resources\faces\Rúben_Dias.png
+Marc Guéhi;OB;15;Manchester City;src\main\resources\faces\Marc_Guéhi.png
+Abdukodir Khusanov;OB;45;Manchester City;src\main\resources\faces\Abdukodir_Khusanov.png
+John Stones;OB;5;Manchester City;src\main\resources\faces\John_Stones.png
+Nathan Aké;OB;6;Manchester City;src\main\resources\faces\Nathan_Aké.png
+Max Alleyne;OB;68;Manchester City;src\main\resources\faces\Max_Alleyne.png
+Rayan Aït-Nouri;OB;21;Manchester City;src\main\resources\faces\Rayan_Aït-Nouri.png
+Nico O'Reilly;OB;33;Manchester City;src\main\resources\faces\Nico_O'Reilly.png
+Matheus Nunes;OB;27;Manchester City;src\main\resources\faces\Matheus_Nunes.png
+Rico Lewis;OB;82;Manchester City;src\main\resources\faces\Rico_Lewis.png
+Rodri Hernández;ZÁ;16;Manchester City;src\main\resources\faces\Rodri_Hernández.png
+Nico González;ZÁ;14;Manchester City;src\main\resources\faces\Nico_González.png
+Tijjani Reijnders;ZÁ;4;Manchester City;src\main\resources\faces\Tijjani_Reijnders.png
+Mateo Kovacic;ZÁ;8;Manchester City;src\main\resources\faces\Mateo_Kovacic.png
+Sverre Nypan;ZÁ;41;Manchester City;src\main\resources\faces\Sverre_Nypan.png
+Phil Foden;ZÁ;47;Manchester City;src\main\resources\faces\Phil_Foden.png
+Rayan Cherki;ZÁ;10;Manchester City;src\main\resources\faces\Rayan_Cherki.png
+Bernardo Silva;ZÁ;20;Manchester City;src\main\resources\faces\Bernardo_Silva.png
+Jérémy Doku;ÚT;11;Manchester City;src\main\resources\faces\Jérémy_Doku.png
+Moreira Savinho;ÚT;26;Manchester City;src\main\resources\faces\Moreira_Savinho.png
+Antoine Semenyo;ÚT;42;Manchester City;src\main\resources\faces\Antoine_Semenyo.png
+Erling Haaland;ÚT;9;Manchester City;src\main\resources\faces\Erling_Haaland.png
+Omar Marmoush;ÚT;7;Manchester City;src\main\resources\faces\Omar_Marmoush.png
+Senne Lammens;BR;31;Manchester United;src\main\resources\faces\Senne_Lammens.png
+Altay Bayindir;BR;1;Manchester United;src\main\resources\faces\Altay_Bayindir.png
+Tom Heaton;BR;22;Manchester United;src\main\resources\faces\Tom_Heaton.png
+Leny Yoro;OB;15;Manchester United;src\main\resources\faces\Leny_Yoro.png
+Matthijs de Ligt;OB;4;Manchester United;src\main\resources\faces\Matthijs_de_Ligt.png
+Lisandro Martínez;OB;6;Manchester United;src\main\resources\faces\Lisandro_Martínez.png
+Harry Maguire;OB;5;Manchester United;src\main\resources\faces\Harry_Maguire.png
+Ayden Heaven;OB;26;Manchester United;src\main\resources\faces\Ayden_Heaven.png
+Tyler Fredricson;OB;33;Manchester United;src\main\resources\faces\Tyler_Fredricson.png
+Patrick Dorgu;OB;13;Manchester United;src\main\resources\faces\Patrick_Dorgu.png
+Luke Shaw;OB;23;Manchester United;src\main\resources\faces\Luke_Shaw.png
+Tyrell Malacia;OB;12;Manchester United;src\main\resources\faces\Tyrell_Malacia.png
+Diego León;OB;35;Manchester United;src\main\resources\faces\Diego_León.png
+Diogo Dalot;OB;2;Manchester United;src\main\resources\faces\Diogo_Dalot.png
+Noussair Mazraoui;OB;3;Manchester United;src\main\resources\faces\Noussair_Mazraoui.png
+Manuel Ugarte;ZÁ;25;Manchester United;src\main\resources\faces\Manuel_Ugarte.png
+Carlos Casemiro;ZÁ;18;Manchester United;src\main\resources\faces\Carlos_Casemiro.png
+Kobbie Mainoo;ZÁ;37;Manchester United;src\main\resources\faces\Kobbie_Mainoo.png
+Bruno Fernandes;ZÁ;8;Manchester United;src\main\resources\faces\Bruno_Fernandes.png
+Mason Mount;ZÁ;7;Manchester United;src\main\resources\faces\Mason_Mount.png
+Amad Diallo;ÚT;16;Manchester United;src\main\resources\faces\Amad_Diallo.png
+Bryan Mbeumo;ÚT;19;Manchester United;src\main\resources\faces\Bryan_Mbeumo.png
+Matheus Cunha;ÚT;10;Manchester United;src\main\resources\faces\Matheus_Cunha.png
+Benjamin Sesko;ÚT;30;Manchester United;src\main\resources\faces\Benjamin_Sesko.png
+Joshua Zirkzee;ÚT;11;Manchester United;src\main\resources\faces\Joshua_Zirkzee.png

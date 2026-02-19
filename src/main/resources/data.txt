@@ -1,0 +1,8 @@
+Anglie:Premier League,Championship,League ONE,League TWO
+Argentina:Primera División,Primera Nacional
+Brazílie:Campeonato Brasileiro Série A,Campeonato Brasileiro Série B
+Česko:Chance Liga,Chance Národní Liga,ČFL - skupina A,ČFL - skupina B,MSFL
+Francie:Ligue 1,Ligue 2
+Itálie:Serie A,Serie B
+Německo:Bundesliga,2. Bundesliga,3. Liga
+Španělsko:LaLiga,LaLiga 2
